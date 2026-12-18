@@ -1,0 +1,20 @@
+[project]
+name = "politescrape"
+version = "0.1.0"
+description = "Polite, resumable async scraping: per-host limits, robots.txt, Retry-After, dedupe, layout alerts"
+requires-python = ">=3.10"
+dependencies = ["httpx>=0.27", "beautifulsoup4>=4.12"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
